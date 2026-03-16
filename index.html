@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio showcasing projects, skills, and contact information." />
+  <title>My Portfolio | Prashasti Jha </title>
+
+  <!-- Favicon Placeholder -->
+  <link rel="icon" href="images/favicon.png" />
+
+  <!-- External Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ====== NAVIGATION ====== -->
+  <header class="header" id="top">
+    <nav class="nav container">
+      <a class="logo" href="#top">Prashasti Jha</a>
+
+      <ul class="nav__list" id="navList">
+        <li><a class="nav__link active" href="#home">Home</a></li>
+        <li><a class="nav__link" href="#about">About</a></li>
+        <li><a class="nav__link" href="#projects">Projects</a></li>
+        <li><a class="nav__link" href="#skills">Skills</a></li>
+        <li><a class="nav__link" href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav__buttons">
+        <button class="btn icon-btn" id="themeToggle" aria-label="Toggle theme">
+          <span class="icon" id="themeIcon">🌙</span>
+        </button>
+        <button class="btn nav__toggle" id="navToggle" aria-label="Toggle navigation menu">
+          <span class="icon">☰</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero" id="home">
+  <div class="container hero__content">
+    <div class="hero__text">
+      <p class="hero__intro">Hello, I'm</p>
+      <h1 class="hero__title">Prashasti Jha</h1>
+      <p class="hero__subtitle">
+        A <span class="highlight">Web Developer</span> passionate about creating clean, responsive, and user-friendly web experiences.
+      </p>
+      <div class="hero__actions">
+        <a href="#projects" class="btn btn--primary">View My Projects</a>
+        <a href="#contact" class="btn btn--secondary">Get In Touch</a>
+      </div>
+    </div>
+
+    <div class="hero__visual">
+      <div class="hero__card">
+        <img
+          src="./images/image.png"
+          alt="Profile picture of Prashasti Jha"
+          class="hero__image"
+        />
+        <div class="hero__badge">
+          <span class="badge">Aspiring Full-Stack Dev</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- ====== ABOUT ====== -->
+    <section class="section" id="about">
+  <div class="container section__grid">
+    <div class="section__header">
+      <h2>About Me</h2>
+      <p>
+        I'm a passionate developer who builds clean, responsive web experiences. I enjoy solving problems, designing intuitive user interfaces, and learning new technologies. As a BCA student, I am eager to expand my skills and create interactive, user-friendly websites that make an impact.
+      </p>
+    </div>
+
+    <div class="about">
+      <div class="about__image-wrapper">
+        <img
+          src="./images/image.png"
+          alt="Profile portrait of Prashasti Jha"
+          class="about__image"
+        />
+      </div>
+
+      <div class="about__content">
+        <div class="about__cards">
+          <article class="card">
+            <h3>Education</h3>
+            <p>Pursuing BCA, focused on web development and programming</p>
+          </article>
+          <article class="card">
+            <h3>Interests</h3>
+            <p>Problem-solving, UI/UX design, and tech innovation</p>
+          </article>
+          <article class="card">
+            <h3>Goals</h3>
+            <p>Build impactful web apps and collaborate on exciting projects</p>
+          </article>
+        </div>
+
+        <p>
+          I love turning ideas into reality through code. Whether it's a simple website or a complex app, I'm always excited to learn and grow in the world of web development.
+        </p>
+
+        <a href="#contact" class="btn btn--primary">Let's Connect</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- ====== PROJECTS ====== -->
+    <section class="section section--alt" id="projects">
+  <div class="container section__header">
+    <h2>Projects</h2>
+    <p>
+      Here are some projects I've worked on. Each one showcases my skills in web development and problem-solving.
+    </p>
+  </div>
+
+  <div class="container projects__grid">
+    <article class="project-card">
+      <div class="project-card__media">
+        <img
+          src="./images/Screenshot 2026-03-16 163948.png"
+          alt="Weather App screenshot"
+          loading="lazy"
+        />
+      </div>
+      <div class="project-card__content">
+        <h3>Weather Dashboard</h3>
+        <p>
+          A responsive web app that fetches real-time weather data for any city using APIs. Features include search functionality, dynamic backgrounds, and local storage for favorite locations.
+        </p>
+        <div class="project-card__tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">API</span>
+        </div>
+        <div class="project-card__links">
+          <a href="https://github.com/PrashastiJha/weather-app" class="link" target="_blank" rel="noopener">Live Demo</a>
+          <a href="https://github.com/PrashastiJha/weather-app" class="link" target="_blank" rel="noopener">Source Code</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-card__media">
+        <img src="./images/Screenshot 2026-03-16 164352.png" alt="To-Do App screenshot" loading="lazy" />
+      </div>
+      <div class="project-card__content">
+        <h3>To-Do List App</h3>
+        <p>
+          A productivity app built with JavaScript for task management. Includes features like adding/removing tasks, marking as complete, and persistent storage using localStorage.
+        </p>
+        <div class="project-card__tags">
+          <span class="tag">JavaScript</span>
+          <span class="tag">LocalStorage</span>
+          <span class="tag">CSS</span>
+        </div>
+        <div class="project-card__links">
+          <a href="https://github.com/PrashastiJha/todo-app" class="link" target="_blank" rel="noopener">Live Demo</a>
+          <a href="https://github.com/PrashastiJha/todo-app" class="link" target="_blank" rel="noopener">Source Code</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-card__media">
+        <img src="./images/Screenshot 2026-03-16 195508.png" alt="Portfolio Website screenshot" loading="lazy" />
+      </div>
+      <div class="project-card__content">
+        <h3>Personal Portfolio</h3>
+        <p>
+          A fully responsive portfolio website built with HTML, CSS, and JavaScript. Showcases projects, skills, and contact information with modern design and animations.
+        </p>
+        <div class="project-card__tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Responsive</span>
+        </div>
+        <div class="project-card__links">
+          <a href="#" class="link" target="_blank" rel="noopener">Live Demo</a>
+          <a href="https://github.com/PrashastiJha/portfolio" class="link" target="_blank" rel="noopener">Source Code</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+        
+ 
+    <!-- ====== SKILLS ====== -->
+    <section class="section" id="skills">
+  <div class="container section__header">
+    <h2>Skills</h2>
+    <p>
+      Technologies and tools I work with to build amazing web experiences. Always learning and expanding my toolkit.
+    </p>
+  </div>
+
+  <div class="container skills__grid">
+    <div class="skill-card">
+      <h3>Frontend</h3>
+      <div class="skill-tags">
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">Responsive Design</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <h3>Backend</h3>
+      <div class="skill-tags">
+        <span class="skill">Node.js</span>
+        <span class="skill">REST APIs</span>
+        <span class="skill">Basic Database</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <h3>Tools & Others</h3>
+      <div class="skill-tags">
+        <span class="skill">Git</span>
+        <span class="skill">GitHub</span>
+        <span class="skill">VS Code</span>
+        <span class="skill">API Integration</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- ====== CONTACT ====== -->
+    
+         <section class="section section--alt" id="contact">
+  <div class="container section__header">
+    <h2>Contact</h2>
+    <p>
+      Want to collaborate or just say hi? I'd love to hear from you. Fill out the form below or reach out directly.
+    </p>
+  </div>
+
+  <div class="container contact__grid">
+    <div class="contact__info">
+      <h3>Let's Connect</h3>
+      <p>
+        I'm open to freelance opportunities, collaborations, and full-time roles. Let's build something amazing together!
+      </p>
+
+      <ul class="contact__details">
+        <li><strong>Email:</strong> <a href="mailto:prashastijha910@gmail.com">prashastijha910@gmail.com</a></li>
+        <li><strong>Location:</strong> Kanpur, India</li>
+        <li><strong>Availability:</strong> Open for freelance & full-time opportunities</li>
+      </ul>
+
+      <div class="social-links">
+        <a class="social-link" href="https://github.com/PrashastiJha" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+        <a class="social-link" href="#" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+        <a class="social-link" href="#" target="_blank" rel="noopener" aria-label="Twitter">Twitter</a>
+      </div>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input
+          id="name"
+          name="name"
+          type="text"
+          placeholder="Your Name"
+          required
+          autocomplete="name"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input
+          id="email"
+          name="email"
+          type="email"
+          placeholder="your.email@example.com"
+          required
+          autocomplete="email"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="6"
+          placeholder="Tell me about your project or just say hello..."
+          required
+        ></textarea>
+      </div>
+
+      <button type="submit" class="btn btn--primary">Send Message</button>
+    </form>
+  </div>
+</section>
+        
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="container footer__content">
+      <p>&copy; <span id="year"></span> Prashasti Jha. All rights reserved.</p>
+      <div class="footer__social">
+        <a href="#" target="_blank" rel="noopener">GitHub</a>
+        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#" target="_blank" rel="noopener">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====== SCRIPTS ====== -->
+  <script src="script.js" defer></script>
+</body>
+</html>
